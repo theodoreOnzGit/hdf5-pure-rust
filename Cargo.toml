@@ -11,7 +11,7 @@ categories = ["encoding", "science"]
 
 [features]
 default = ["std"]
-std = ["hdf5-pure/std", "hdf5-pure/checksum"]
+std = ["dep:hdf5-pure", "hdf5-pure/std", "hdf5-pure/checksum"]
 
 [dependencies]
-hdf5-pure = { version = "0.20.0", default-features = false }
+hdf5-pure = { version = "0.20.0", default-features = false, optional = true }
