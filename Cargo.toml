@@ -1,0 +1,17 @@
+[package]
+name = "hdf5-outram-park-utilities"
+version = "0.0.1"
+edition = "2021"
+license = "AGPL-3.0-only"
+description = "Add-ons to the pure-Rust hdf5-pure crate, for OpenMC-compatible HDF5 files: rank-2 integer attributes."
+repository = "https://github.com/theodoreOnzGit/hdf5-pure-rust"
+readme = "README.md"
+keywords = ["hdf5", "openmc", "nuclear"]
+categories = ["encoding", "science"]
+
+[features]
+default = ["std"]
+std = ["hdf5-pure/std", "hdf5-pure/checksum"]
+
+[dependencies]
+hdf5-pure = { version = "0.20.0", default-features = false }
